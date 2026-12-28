@@ -1,176 +1,28 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portofolio</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <title>Azzulfa Maulida Salim | Portofolio</title>
+    <meta name="description" content="Azzulfa Maulida Salim Portofolio - Web Developer">
 </head>
 <body>
-
-    <!--NAVBAR-->
-    <header>
-        <nav class="navbar">
-            <div class="logo">
-                <h1>Azzulfa Maulida Salim</h1>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#hero">Hero</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-<main>
-    <!-- HERO SECTION -->
-    <section id="hero" class="section">
-        <div class="text-content">
-            <h2 ><span>Tentang Saya</span></h2>
-              <a class="button" href="#projects">Lihat Projects saya</a>
-            <p>Mahasiswa Teknik Informatika yang tertarik pada dunia teknologi, pemograman, dan pengembangan aplikasi digital</p>
-
-            <div class="hero-image">
-                <img src="img/hero-image.png" alt="Hero Image">
-            </div>
-        </div>
-    </section>
-
-<br>
-    <!-- ABOUT SECTION -->
-    <section id="about" class="section">
-        <div class="about-content">
-            <h2 class="about-me">About Me</h2>
-            </div>
-            <div class="about-text">
-                <h3>Who i am </h3>
-                <p> Hallo! Saya Azzulfa Maulida Salim, seorang mahasiswa Teknik Informatika yang sedang menempuh pendidikannya di bidang teknologi dan pengembangan perangkkat lunak
-                .</p>
-
-                <ul class="facts">
-                    <li><h3>Latar Belakang</h3><p>Pendidikan atau pengalaman singkat</p></li>
-
-                    <li><h3>Hobi</h3><p>Beberapa hobi yang saya sukai</p></li>
-
-                    <li><h3>Tujuan</h3><p>Tujuan saya dalam bidang teknologi</p></li>
-                </ul>
-        </div>
-    </section>
-
-
-    <!-- SKILLS SECTION -->
-    <section id="skills" class="section">
-        <h2 class="section-title"> My <span>Skills</span></h2>
-
-        <p class="section-description">
-            Beberapa kemampuan yang telah saya kuasai dan sedang saya pelajari.
-        </p>
-
-        <div>
-            <h3 class="skills-html">HTML</h3>
-            <p>Struktur dasar halaman website</p>
-        </div>
-
-        <div>
-            <h3 class="skills-css">CSS</h3>
-            <p>Desain dan mempercantik tampilan website</p>
-        </div>
-
-        <div>
-            <h3 class="skills-git">Git & GitHub</h3>
-            <p>Mengelola dan menyimpan kode program</p>
-        </div>
-
-        <div>
-            <h3 class="skills-word">Microsoft Word:</h3>
-            <p>Mampu membuat dan mengatur dokumen.</p>
-        </div>
-    </section>
-
-    <!--PROJECTS SECTION-->
-    <section id="projects" class="section">
-        <h2 class="section-title">My <span>Projects</span></h2>
-        <div class="projects">
-            <article class="project">
-                <img src="img/project1.png" alt="Project 1">
-                <div class="project-body">
-                    <h3>Project 1</h3>
-                    <p>Deskripsi singkat tentang project 1.</p>
-                    <a href="https://example.com/project1" target="_blank">Lihat Project</a>
-                </div>
-            </article>
-        </div>
-            <article class="project">
-                <img src="img/project2.png" alt="Project 2">
-                <div class="project-body">
-                    <h3>Project 2</h3>
-                    <p>Deskripsi singkat tentang project 2.</p>
-                    <a href="https://example.com/project2" target="_blank">Lihat Project</a>
-                </div>
-            </article>
-        </div>
-
-        <div class="projects">
-            <article class="project">
-                <img src="img/project3.png" alt="Project 3">
-                <div class="project-body">
-                    <h3>Project 3</h3>
-                    <p>Deskripsi singkat tentang project 3.</p>
-                    <a href="https://example.com/project3" target="_blank">Lihat Project</a>
-                </div>
-            </article>
-    </section>
-
-
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="section">
-        <h2 class="section-title">
-            Contact <span>Me</span>
-        </h2>
-            <ul>
-                <li>
-                    <p>Whasthap:
-                        <a href="https://wa.me/6281234567890"target="_blank">089513509075</a>
-                    </p>
-                </li>
-
-                <li>
-                    <p>Email:
-                        <a href="">Gmail
-                        </a>
-                    </p>
-                </li>
-
-                <li>
-                    <p>Instagram:
-                        <a href="" target="_blank">instgram</a>
-                    </p>
-            </ul>
-        </div>
-
-        </div>
-    </section>
-
-</main>
-
-    <!-- FOOTER -->
-    <footer>
-
-        <p>
-            © 2026 Azzulfa Maulida Salim. All rights reserved.
-        </p>
-
-      
-
-    </footer>
-
-
-
-
-
-
-
+    <header class="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="logo" href="#hero">arga.</a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+      <label class="nav-button" for="nav-toggle">
+        <span class="sr-only">Buka atau tutup menu</span>
+        <span class="bars"></span>
+      </label>
+      <ul class="nav-menu">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#projects">Karya</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+  
 </body>
 </html>
