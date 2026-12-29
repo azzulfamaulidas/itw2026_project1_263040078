@@ -104,3 +104,42 @@ h1 span, a { color: var(--accent); }
 
 .nav-menu a:hover { color: var(--accent); }
 
+/* HOME */
+.hero {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  padding-block: 3rem;
+  animation: rise 0.7s ease-out both;
+}
+
+.hero-image { width: min(100%, 360px); margin-inline: auto; }
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border: 2px solid var(--accent);
+  border-radius: 0.5rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  font: 600 1rem var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.button-outline { background: transparent; color: var(--accent); }
+.button:hover { transform: translateY(-3px); }
+
+
