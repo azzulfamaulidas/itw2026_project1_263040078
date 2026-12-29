@@ -200,3 +200,34 @@ h1 span, a { color: var(--accent); }
   border-top: 1px solid var(--border);
   text-align: center;
 }
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (min-width: 768px) {
+  .nav-toggle, .nav-button { display: none; }
+  .nav-menu {
+    display: flex;
+    gap: 1.5rem;
+    width: auto;
+    max-height: none;
+    visibility: visible;
+  }
+  .hero { grid-template-columns: 1.2fr 0.8fr; min-height: 75vh; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Tema putih dan cyan */
+.hero-image { filter: drop-shadow(18px 18px 0 #a5f3fc); }
+.site-header { border-bottom: 3px solid #22d3ee; }
+#about, #projects { width: 100%; padding-inline: max(1rem, (100% - 1100px) / 2); background: #ecfeff; }
+.badge { background: #cffafe; }
+.button:not(.button-outline) { background: #22d3ee; border-color: #22d3ee; color: #083344; }
+.card { border-top: 4px solid #22d3ee; box-shadow: 0 8px 24px rgb(14 116 144 / 0.1); }
+.site-footer { background: #cffafe; }
