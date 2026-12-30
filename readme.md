@@ -4,7 +4,7 @@
 - Nama  : Azzulfa Maulida Salim
 - NIM   : 263040078
 - Kelas : Teknik Informatika B
-- Live  : https://username.github.io/itw2026_project1_263040078/
+- Live  : https://azzulfamaulidas.github.io/itw2026_project1_263040078/
 
 ## Deskripsi
 Website portfolio pribadi yang dibuat sebagai Project 1 mata kuliah Internet dan Teknologi Web.
