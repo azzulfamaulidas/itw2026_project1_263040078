@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap");
+
 :root {
   --bg: #ffffff;
   --surface: #ffffff;
@@ -92,7 +94,9 @@ h1 span, a { color: var(--accent); }
   transition: max-height 0.3s, visibility 0.3s;
 }
 
-.nav-toggle:checked ~ .nav-menu { max-height: 16rem; visibility: visible; }
+.nav-toggle:checked ~ .nav-menu { 
+  max-height: 16rem; visibility: visible; 
+}
 
 .nav-menu a {
   display: block;
@@ -102,7 +106,9 @@ h1 span, a { color: var(--accent); }
   transition: color 0.2s;
 }
 
-.nav-menu a:hover { color: var(--accent); }
+.nav-menu a:hover { 
+  color: var(--accent); 
+}
 
 /* HOME */
 .hero {
@@ -113,7 +119,13 @@ h1 span, a { color: var(--accent); }
   animation: rise 0.7s ease-out both;
 }
 
-.hero-image { width: min(100%, 360px); margin-inline: auto; }
+.hero-image {
+  width: min(100%, 360px);
+  aspect-ratio: 1 / 1;      
+  object-fit: cover;         
+  object-position: center bottom; 
+  border-radius: 50%;        
+}
 
 .badge {
   display: inline-block;
